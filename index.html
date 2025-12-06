@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="./assets/styles/style.css">
+    <script src="https://kit.fontawesome.com/1acfdd8e0d.js" crossorigin="anonymous"></script>
+</head>
+<body>
+     <!-- HEADER (NAVBAR) -->
+     <header id="header">
+        <nav class="navbar-container">
+          <input type="checkbox" class="menu-toggle" id="menu-toggle">
+          <label for="menu-toggle" class="menu-btn">☰</label>
+          <ul class="nav-links">
+            <li><a href="#section2">ABOUT ME</a></li>
+            <li><a href="#section3">SKILLS</a></li>
+            <li><a href="#section4">PROJECTS</a></li>
+            <li><a href="#section5">CONTACTS</a></li>
+          </ul>
+        </nav>
+    </header>
+
+    <!-- MAIN CONTENTS -->
+    <main>
+        
+        <!-- MAIN BANNER -->
+        <section id="section1" class="hero">
+            <div class="hero-image">
+                <div class="gradient1"></div>
+                <img src="./assets/images/picnako.jpg" alt="Hero Image">
+            </div>
+            <div class="hero-intro">
+                <div class="gradient2"></div>
+                <h1>HI! I’m John An Aspiring web developer</h1>
+                <p>I'm a student currently exploring the world of Information Technology with a growing interest in web development and digital solutions.</p>
+                <a href="./pages/CV.pdf" download><button class="btn">Download CV</button></a>
+                <div class="gradient3"></div>
+            </div>
+  
+        </section>
+        
+        <!-- ABOUT ME -->
+         <section id="section2">
+            <h1 class="section2-title">GET TO KNOW ME</h1>
+            <div class="about-me-intro">
+                <div class="text-content"><h1 class="about-me-intro-h1">How it all began</h1>
+                <p>It started with a simple curiosity about how websites work — and quickly turned into a passion for creating them. As I explored the world of front-end development, I discovered how much I enjoy turning ideas into responsive, user-friendly web experiences.
+                Now, I'm focused on mastering HTML, CSS, and JavaScript, while learning modern frameworks to expand my skills. My goal is to grow into a full-stack developer and build real-world projects that make a difference.</p> <br> <p>Now, I'm focused on mastering HTML, CSS, and JavaScript, while learning modern frameworks to expand my skills. My goal is to grow into a full-stack developer and build real-world projects that make a difference.</p></div>
+                <div class="image-wrap">
+                  <div class="gradient4"></div> 
+                  <img src="./assets/images/Screenshot 2025-08-01 235226.png" alt="">
+                </div>
+            </div>
+         </section>
+         
+        <!-- SKILLS -->
+        <section id="section3" class="skills">
+            <h2>MY SKILLS</h2>
+            <div class="skill-list">
+              <div class="gradient5"></div> 
+                <div class="skill-card skill-card-1">
+                    <h2>Basic Web Developing Tools</h2>
+                    <i class="fa-brands fa-js"></i>
+                    <h3>JavaScript</h3>
+                    <i class="fa-brands fa-css3-alt"></i>
+                    <h3>CSS</h3>
+                    <i class="fa-brands fa-html5"></i>
+                    <h3>HTML</h3>
+                </div>
+                <div class="skill-card skill-card-2">
+                    <h2>My Tools & Workflow</h2>
+                    <i class="fa-brands fa-square-github"></i>
+                    <h3>GitHub</h3>
+                    <i class="fa-brands fa-linkedin"></i>
+                    <h3>LinkedIn</h3>
+                    <img src="./assets/images/icons8-visual-studio-50.png" alt="">
+                    <h3>Visual Studio Code</h3>
+                </div>
+                <div class="skill-card skill-card-3">
+                    <h2>My Interpersonal Skills</h2>
+                    <i class="fa-solid fa-book-open"></i>
+                    <h3>Fast Learner</h3>
+                    <i class="fa-solid fa-people-group"></i>
+                    <h3>Collaborative</h3>
+                    <i class="fa-solid fa-toolbox"></i>
+                    <h3>Resourcefulness</h3>
+                </div>
+              <div class="gradient6"></div> 
+            </div>
+        </section>
+       
+        <!-- WORKS/PROJECTS -->
+        <section id="section4" class="works">
+            <div class="gradient7"></div>
+            <h2>MY WORKS</h2>
+            <div class="sect4-wrapper slider-wrapper">
+                <div class="section4-slider">
+                    <!-- PROJECT 1 - NIKE HUB -->
+                    <div class="work-card">
+                        <div class="work-card-container">
+                            <img src="./assets/images/html-css-js.jpg" alt="">
+                            <h3>My Personal Projects</h3>
+                            <div class="section-4-title-divider"></div>
+                            <p>This section features the websites I’ve developed as part of my learning journey in web development. Each project highlights my skills in design, coding, and creating user-friendly online experiences.</p>
+                            <br><p>You can check it <a href="./pages/personal-projects.html">HERE!</a>!</p>
+                        </div>
+                    </div>
+
+            <!-- PROJECT 2 - MY PORTFOLIO -->
+            <div class="work-card">
+                <div class="work-card-container">
+                    <img src="./assets/images/figma.png" alt="">
+                    <h3>My Figma Projects</h3>
+                    <div class="section-4-title-divider"></div>
+                    <p>A collection of my Figma design projects featuring website interface prototypes and professional presentation layouts. Each design demonstrates my growth in user experience, visual styling, and effective information display.</p>
+                    <br><p>You can check it <a href="./pages/figma-projects.html">HERE!</a>!</p>
+                </div>
+            </div>
+
+            <!-- PROJECT 3 - ADD YOUR THIRD PROJECT -->
+            <div class="work-card">
+                <div class="work-card-container">
+                    <img src="./assets/images/group-project-img.png" alt="">
+                    <h3>Group Projects</h3>
+                    <div class="section-4-title-divider"></div>
+                    <p>A collection of group projects that demonstrate teamwork, collaboration, and practical application of technical skills. Each project reflects how we combined our strengths to achieve common objectives.</p>
+                    <br><p>You can check it <a href="./pages/group-projects.html">HERE!</a>!</p>
+                </div>
+            </div>
+        </div>
+        <div class="gradient8"></div>
+        <!-- Carousel Navigation Buttons -->
+        <button class="nav-button-4 prev" onclick="prevCard4()"></button>
+        <button class="nav-button-4 next" onclick="nextCard4()"></button>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="section5" class="contact-section">
+    <div class="contact-container">
+        <div class="contact-form-wrapper">
+            <h2 class="contact-title">Get In Touch</h2>
+            <p class="contact-subtitle">Have a question or want to work together? I'd love to hear from you!</p>
+            
+            <form class="contact-form" action="./pages/contact-message.html">
+                <div class="contact-input-box">
+                    <span>Name</span>
+                    <input type="text" placeholder="Your Name" name="name" required>
+                </div>
+
+                <div class="contact-input-box">
+                    <span>Email</span>
+                    <input type="email" placeholder="Your Email" name="email" required>
+                </div>
+
+                <div class="contact-input-box">
+                    <span>Subject</span>
+                    <input type="text" placeholder="Subject" name="subject" required>
+                </div>
+
+                <div class="contact-input-box">
+                    <span>Message</span>
+                    <textarea placeholder="Your Message" rows="6" name="message" required></textarea>
+                </div>
+
+                <button type="submit" class="contact-btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+</section>
+    </main>
+    <script src="./assets/styles/gsap.min.js"></script>
+    <script src="./assets/styles/ScrollTrigger.min.js"></script>
+    <script src="./assets/styles/script.js"></script>
+    <script src="./assets/styles/carousel.js"></script>
+</body>
+    <!-- FOOTER -->
+     <footer>
+  <div class="footer-container">
+    <!-- Contact -->
+    <div class="footer-column">
+      <h3>Contact</h3>
+      <ul>
+        <li><i class="fa-solid fa-envelope"></i> johncarlcabahug01@gmail.com</li>
+        <li><i class="fa-solid fa-phone"></i> +63 961 203 7049</li>
+        <li><a href="./pages/contact.html">Contact Form</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Links -->
+    <div class="footer-column">
+      <h3>Follow Me</h3>
+      <ul>
+        <li><a href="https://github.com/Bocchi-69" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-square-github"></i> GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/yourusername/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/johncarl.cabahug.3/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook"></i> Facebook</a></li>
+      </ul>
+    </div>
+
+    <!-- Copyright -->
+    <div class="footer-column">
+      <h3>&nbsp;</h3>
+      <div class="footer-copyright">
+        &copy; 2025 John. All rights reserved.
+      </div>
+    </div>
+  </div>
+</footer>
+</html>

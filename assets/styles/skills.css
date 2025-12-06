@@ -1,0 +1,132 @@
+/* SKILLS */
+.skills{
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    transform: translateY(10px);
+    transition: opacity 0.4s, transform 1s;
+}
+.section2-title {
+    font-family: 'poppins-semibold';
+    font-size: 3rem;
+    margin-bottom: 100px;
+    color: #ffffff;
+    text-align: center;
+}
+.skills h2 {
+    width: 100%;
+    text-align: center;
+    font-family: 'poppins-semibold';
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+.skill-list{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    padding: 0;
+    gap: 15px;
+    z-index: 1;
+}
+.skill-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: 365px;
+    height: auto;
+    background-color: #1a1a1a;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease;
+    gap: 20px;
+    padding: 20px;
+    position: relative;
+    border-radius: 30px;
+    border: solid 2px #d3c4fb;
+}
+
+.skill-card-1 {
+    background: #1F0B54;
+}
+
+.skill-card-2 {
+    background: #7f68b8;
+}
+
+.skill-card-3 {
+    background: #2F1D5B;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px) scale(1.03); 
+    box-shadow: 0 8px 32px rgba(0,0,0,0.18); 
+}
+.skill-card h2 {
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'poppins-semibold';
+    font-size: 1.5rem;
+    margin-top: 20px;
+    padding: 10px;
+}
+.skill-card i{
+    font-size: 5rem;
+    color: #ffffff;
+    margin-top: 10px;
+}
+.skill-card img{
+    width: 5rem;
+    margin-top: 10px;
+}
+/* Responsive Styles */
+@media (max-width: 1200px) {
+    .hero {
+        flex-direction: column;
+        gap: 40px;
+        height: auto;
+        text-align: center;
+    }
+    .hero-image {
+        max-width: 300px;
+        height: 300px;
+    }
+    .hero-intro h1 {
+        font-size: 2.8rem;
+    }
+    .hero-intro p {
+        font-size: 1.2rem;
+    }
+       .skill-list {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+    }
+}
+@media (max-width: 900px) {
+    .skill-list {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+    }
+}
+
+@media (max-width: 600px) {
+    section {
+        padding: 30px 4vw;
+    }
+    .skills h2{
+        font-size: 1.5rem;
+    }
+    .skill-card{
+        width: 100%;
+        min-width: unset;
+        max-width: 100%;
+        padding: 16px 6px;
+    }
+}
+

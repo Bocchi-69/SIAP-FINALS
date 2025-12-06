@@ -1,0 +1,159 @@
+@font-face {
+    font-family: 'poppins';
+    src: url(../fonts/Poppins-Regular.ttf);
+  }
+
+@font-face {
+    font-family: 'poppins-semibold';
+    src: url(../fonts/Poppins-SemiBold.ttf);
+  } 
+
+section {
+    min-height: 100vh;
+    padding: 60px 0;     
+    box-sizing: border-box;
+}
+
+#section1 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 20px 0;
+    animation: fadeIn 1s ease-in-out;
+}
+
+main{
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    background-color: #0E071E;
+}
+.hero{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+    gap: 80px;
+    position: relative;
+}
+.hero-image {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 464px;
+    height: 320px;
+    min-width: 300px;
+    margin: 0;
+}
+.hero-image img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #d3c4fb;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+    background: #fff;
+}
+.hero-intro{
+    max-width: 600px;
+}
+.hero-image,
+.hero-intro {
+    position: relative;
+    z-index: 1;
+}
+.hero-intro h1 {
+    font-family: 'poppins-semibold';
+    font-size: 55px;      
+    margin-bottom: 10px;
+    text-align: start;
+}
+.hero-intro p {
+    font-family: 'poppins';
+    font-size: 1.5rem; 
+    margin-bottom: 0;
+    text-align: start;
+}
+.hero-intro button {
+    background-color: #4b3a75;
+    color: #fff;
+    border: solid 2px #d3c4fb;
+    border-radius: 6px;
+    font-family: 'poppins-semibold';
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+    .hero {
+        flex-direction: column;
+        gap: 40px;
+        height: auto;
+        text-align: center;
+    }
+    .hero-image {
+        max-width: 300px;
+        height: 300px;
+    }
+    .hero-intro h1 {
+        font-size: 2.8rem;
+    }
+    .hero-intro p {
+        font-size: 1.2rem;
+    }
+       .skill-list {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+    }
+}
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column !important;
+        gap: 40px;
+        height: auto;
+        text-align: center;
+        padding: 40px 0;
+    }
+    .hero-image {
+        max-width: 220px;
+        height: 220px;
+    }
+    .hero-intro h1 {
+        font-size: 2.5rem;
+    }
+    .hero-intro p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 600px) {
+    section {
+        padding: 30px 4vw;
+    }
+    .hero-intro h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+       .hero-intro h1 {
+        font-size: 2rem;
+    }
+}

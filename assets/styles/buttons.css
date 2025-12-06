@@ -1,0 +1,22 @@
+@font-face {
+    font-family: 'poppins-semibold';
+    src: url(../fonts/Poppins-SemiBold.ttf);
+  } 
+
+.btn{
+    font-family: 'poppins-semibold';
+    width: 100%;
+    padding: 15px;
+    background-color: #7F68B8;
+    color: #ffffff;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.2s ease;
+}
+.btn:hover{
+    background-color: #866cc7;
+    color: #fff;
+}

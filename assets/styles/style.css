@@ -1,0 +1,36 @@
+@import 'buttons.css';
+@import 'navbar.css';
+@import 'main.css';
+@import 'footer.css';
+@import 'contact-us.css';
+@import 'contact-msg.css';
+@import 'finalnotes.css';
+@import 'skills.css';
+@import 'aboutme.css';
+@import 'projects.css';
+@import 'gradient.css';
+@import 'project-subpages.css';
+
+@font-face {
+    font-family: 'bebas-nue';
+    src: url(../fonts/BebasNeue-Regular.ttf);
+  }
+
+@font-face {
+    font-family: 'poppins';
+    src: url(../fonts/Poppins-Regular.ttf);
+  }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+html, body {
+    background-color: #0E071E;
+    font-family: 'poppins';
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  

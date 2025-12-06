@@ -1,0 +1,143 @@
+.gradient1{
+    position: absolute;
+    width: 1000px;
+    height: 1000px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, #450556, #0e071e00);
+    opacity: 0.5;
+    z-index: -1;
+}
+
+.gradient2{
+    position: absolute;
+    top: -800px;
+    width: 1000px;
+    height: 1000px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, #7F68B8, #0e071e00);
+    opacity: 0.3;
+    z-index: -1;
+}
+.gradient3{
+    position: absolute;
+    top: -100px;
+    width: 1000px;
+    height: 1000px;
+    border-radius: 50%;
+    border: none;
+    background: radial-gradient(closest-side, #1F0B54, #0e071e00);
+    opacity: 0.5;
+    z-index: -1;
+}
+.gradient4 {
+    position: absolute;
+    top: -65%;
+    left: -35%;
+    width: 700px;
+    height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, #5d4a83, #0e071e00);
+    opacity: 0.3;
+    z-index: -1;
+    border: none;
+}
+.gradient5 {
+    position: absolute;
+    top: -10%;
+    left: -25%;
+    width: 900px;
+    height: 900px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, #433397, #0e071e00);
+    opacity: 0.3;
+    z-index: 0;
+    border: none;
+}
+.gradient6 {
+    position: absolute;
+    top: -10%;
+    right: -25%;
+    width: 900px;
+    height: 900px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, #422F8F, #0e071e00);
+    opacity: 0.5;
+    z-index: 0;
+    border: none;
+}
+.gradient7 {
+    position: absolute;
+    top: -20%;
+    right: -20%;
+    width: 1000px;
+    height: 1000px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, #673ad8, #0e071e00);
+    opacity: 0.2;
+    z-index: 0;
+    border: none;
+}
+.gradient8 {
+    position: absolute;
+    left: -20%;
+    width: 1000px;
+    height: 1000px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, #4831ae, #0e071e00);
+    opacity: 0.9;
+    z-index: 0;
+    border: none;
+}
+.gradient9 {
+    position: absolute;
+    left: -80%;
+    width: 1000px;
+    height: 1000px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, #483179, #0e071e00);
+    opacity: 1;
+    z-index: 0;
+    border: none;
+}
+.gradient10 {
+    position: absolute;
+    right: -80%;
+    width: 1000px;
+    height: 1000px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, #483179, #0e071e00);
+    opacity: 0.5;
+    z-index: 0;
+    border: none;
+}
+@media (max-width: 1024px) {
+    .gradient1, .gradient2, .gradient3, .gradient4, .gradient7, .gradient8, .gradient9, .gradient10 {
+        width: 800px;
+        height: 800px;
+    }
+    .gradient1, .gradient5, .gradient6, .gradient7 {
+        opacity: 0.2;
+        z-index: -1;
+    }
+    .gradient5{ 
+        display: hidden;
+    }
+}
+@media (max-width: 768px) {
+    .gradient1, .gradient2, .gradient3, .gradient4, .gradient5, .gradient6, .gradient7, .gradient8, .gradient9, .gradient10 {
+        width: 600px;
+        height: 600px;
+    }
+}
+@media (max-width: 480px) {
+    .gradient1, .gradient2, .gradient3, .gradient4, .gradient5, .gradient6, .gradient7, .gradient8, .gradient9, .gradient10 {
+        width: 400px;
+        height: 400px;
+    }
+}
+@media (max-width: 320px) {
+    .gradient1, .gradient2, .gradient3, .gradient4, .gradient5, .gradient6, .gradient7, .gradient8, .gradient9, .gradient10 {
+        width: 300px;
+        height: 300px;
+    }
+}
